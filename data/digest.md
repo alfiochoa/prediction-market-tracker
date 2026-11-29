@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-11-28 20:02 UTC._
+_Snapshot generated 2026-11-29 07:27 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-11-28 20:02 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will i reach 4700 mana balance on manifold before november 30](https://manifold.markets/MarkoSammul/will-i-reach-4700-mana-balance-on-m) | 99% | +43.8 pp | 4,207 |
-| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 73% | +39.6 pp | 1,476 |
-| [P != NP  (will it be proven by April 2027)](https://manifold.markets/LarsDoucet/p-np-537cbc88aa90) | 43% | +31.9 pp | 609 |
-| [Will AIs be widely recognized as having developed a new, innovative, foundational mathematical theory before 2030?](https://manifold.markets/MatthewBarnett/will-ais-be-widely-recognized-as-ha) | 90% | +20.7 pp | 7,918 |
-| [Will the S&P 500 increase in at least 3 of the 4 quarters of 2026?](https://manifold.markets/Ernie/will-the-sp-500-increase-in-at-leas) | 24% | +12.0 pp | 982 |
+| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 80% | +47.3 pp | 2,713 |
+| [Will P vs NP be resolved by Nov 20, 2027?](https://manifold.markets/Bayesian/will-p-vs-np-be-resolved-by-nov-20) | 66% | +26.0 pp | 83,940 |
+| [Will AIs be widely recognized as having developed a new, innovative, foundational mathematical theory before 2030?](https://manifold.markets/MatthewBarnett/will-ais-be-widely-recognized-as-ha) | 90% | +21.1 pp | 8,006 |
+| [2026 World Chess Championship: Will every long game (70+ moves) be followed by a short draw (<50 moves)?](https://manifold.markets/Zeolite/2026-world-chess-championship-will) | 71% | +11.3 pp | 452 |
+| ["Avengers: Doomsday" breaks the record for the biggest opening weekend of all time?](https://manifold.markets/Ziddletwix/avengers-doomsday-breaks-the-record) | 88% | +8.5 pp | 1,306 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will Jensen leave again in 2026?](https://manifold.markets/Bayesian/will-jensen-leave-again-in-2026) | 6% | -44.1 pp | 744 |
-| [Will Jensen Huang cease to be CEO of Nvidia again before the end of 2026?](https://manifold.markets/cash/will-jensen-huang-cease-to-be-ceo-o-I5ZAtLUl9N) | 7% | -43.4 pp | 1,021 |
-| [Anthropic Claims to Solve a Millennium Prize Problem before 2027?](https://manifold.markets/JaundicedBaboon/anthropic-claims-to-solve-a-millenn) | 68% | -25.1 pp | 3,694 |
-| [P = NP (will it be proven by April 2027)](https://manifold.markets/LarsDoucet/p-np) | 6% | -18.2 pp | 423 |
-| [Will Anthropic’s revenue growth re-accelerate in Q4 2026?](https://manifold.markets/Simon74fe/will-anthropics-revenue-growth-reac) | 15% | -14.0 pp | 1,685 |
+| [Will Jensen Huang cease to be CEO of Nvidia again before the end of 2026?](https://manifold.markets/cash/will-jensen-huang-cease-to-be-ceo-o-I5ZAtLUl9N) | 7% | -43.4 pp | 770 |
+| [Will Bayern Munich win the 2026/2027 Bundesliga season](https://manifold.markets/Tantalost/will-bayern-munich-win-the-20262027) | 63% | -24.9 pp | 711 |
+| [Will New Zealand have another general election before EOY 2027?](https://manifold.markets/Jack1/will-new-zealand-have-another-gener) | 16% | -18.6 pp | 1,091 |
+| [Will Israel hold an election in 2027?](https://manifold.markets/Plant/will-israel-hold-an-election-in-202) | 41% | -18.5 pp | 578 |
+| [Bitcoin below $55K in 2026?](https://manifold.markets/predyx_markets/bitcoin-below-55k-in-2026) | 53% | -13.8 pp | 563 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
