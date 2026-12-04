@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-03 07:20 UTC._
+_Snapshot generated 2026-12-04 07:56 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-03 07:20 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will Donald Trump mention Nancy Pelosi's (or Paul Pelosi's) stock holdings during 2026?](https://manifold.markets/KieranGoode/will-donald-trump-mention-nancy-pel) | 93% | +52.4 pp | 2,854 |
-| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 71% | +31.3 pp | 5,066 |
-| [Bitcoin below $55K in 2026?](https://manifold.markets/predyx_markets/bitcoin-below-55k-in-2026) | 79% | +24.0 pp | 2,179 |
-| [Will a Manifest speaker run a direct science funding Organization by mid 2027?](https://manifold.markets/Ernie/will-a-manifest-speaker-run-a-direc) | 37% | +14.5 pp | 8,979 |
-| [Will Donald Trump visit China before January 1, 2027?](https://manifold.markets/JorisRoos/will-donald-trump-visit-china-befor) | 99% | +11.7 pp | 9,594 |
+| [Bitcoin $50K before $90K?](https://manifold.markets/predyx_markets/bitcoin-50k-before-90k) | 82% | +56.0 pp | 5,539 |
+| [Will Anthropic (ANT) close above $100.00 on Friday, December 4, 2026?](https://manifold.markets/theman/will-anthropic-ant-close-above-1000) | 95% | +45.0 pp | 5,026 |
+| [Bitcoin below $48K in 2026?](https://manifold.markets/predyx_markets/bitcoin-below-48k-in-2026) | 62% | +41.5 pp | 7,735 |
+| [Bitcoin below 50k before July 2027?](https://manifold.markets/OnlySlides/bitcoin-below-50k-before-july-2027) | 90% | +36.3 pp | 5,430 |
+| [Will a practical break of RSA-2048 or NIST P-256 (ECC) be publicly demonstrated by 30 June 2027?](https://manifold.markets/Jack1/will-a-practical-break-of-rsa2048-o) | 41% | +25.7 pp | 5,997 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will a THIRD Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/qhyzn/will-a-third-millennium-prize-probl) | 36% | -18.0 pp | 5,723 |
-| [Will China reinstate or enforce export restrictions on gallium after current suspension expires in Nov?](https://manifold.markets/MikhailTal/will-china-reinstate-or-enforce-exp) | 13% | -15.2 pp | 7,195 |
-| [Will there be an AI loss of control incident that causes over $100 million in damages in 2026?](https://manifold.markets/waterlilly/will-there-be-an-ai-loss-of-control) | 6% | -15.0 pp | 1,750 |
-| [Trump golfs on >25% of days in 2026?](https://manifold.markets/brod/trump-golfs-on-25-of-days-in-2026) | 2% | -11.9 pp | 4,781 |
-| [Will AI wipe out humanity by 2030? [resolves N/A in 2027]](https://manifold.markets/EliezerYudkowsky/will-ai-wipe-out-humanity-by-2030-r) | 25% | -11.8 pp | 35,728 |
+| [Will the Chiefs vs. Rams Thursday Night Football game have 43 or more total points?](https://manifold.markets/holidayinn/will-the-chiefs-vs-rams-thursday-ni) | 2% | -47.6 pp | 1,051 |
+| [Will Jensen Huang cease to be CEO of Nvidia again before the end of 2026?](https://manifold.markets/cash/will-jensen-huang-cease-to-be-ceo-o-I5ZAtLUl9N) | 10% | -39.9 pp | 4,387 |
+| [Will BP returned to Israel after two years in exile?](https://manifold.markets/CarmelHadar/will-bp-returned-to-israel-after-tw) | 4% | -30.0 pp | 8,659 |
+| [Will we get rational reinforcement learning before 2027?](https://manifold.markets/patrik/will-we-get-rational-reinforcement) | 15% | -20.1 pp | 1,000 |
+| [Will there be a non-galactic polynomial-time integer factorization algorithm by EOY 2028?](https://manifold.markets/morallawwithin/will-there-be-a-nongalactic-polynom) | 31% | -19.3 pp | 993 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
