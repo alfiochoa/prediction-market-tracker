@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-06 07:33 UTC._
+_Snapshot generated 2026-12-06 20:31 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-06 07:33 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Bitcoin $50K before $90K?](https://manifold.markets/predyx_markets/bitcoin-50k-before-90k) | 99% | +71.0 pp | 6,086 |
-| [CXMT starts mass production of HBM3 in 2026?](https://manifold.markets/Bayesian/cxmt-starts-mass-production-of-hbm3) | 92% | +33.0 pp | 2,077 |
-| [Will the Swift Centre beat Polymarket?](https://manifold.markets/bens/will-the-swift-centre-beat-polymark) | 95% | +16.1 pp | 8,051 |
-| [Factoring in P by EOY 2027?](https://manifold.markets/EricNeyman/factoring-in-p-by-eoy-2027) | 36% | +11.2 pp | 4,329 |
-| [Did COVID-19 come from a laboratory?](https://manifold.markets/IsaacKing/did-covid19-come-from-a-laboratory) | 30% | +5.1 pp | 9,762 |
+| [Bitcoin $50K before $90K?](https://manifold.markets/predyx_markets/bitcoin-50k-before-90k) | 99% | +72.0 pp | 4,026 |
+| [Will Chuck Schumer announce he’s not running for reelection before EOY 2027?](https://manifold.markets/JasonMendoza2008/will-chuck-schumer-announce-hes-not-SS2862q5dt) | 99% | +66.6 pp | 3,310 |
+| [Will Chuck Schumer stop being Senate Democratic Leader before 2030?](https://manifold.markets/cash/will-chuck-schumer-stop-being-senat-18d062ab3e26) | 99% | +16.6 pp | 2,405 |
+| [Will the Swift Centre beat Polymarket?](https://manifold.markets/bens/will-the-swift-centre-beat-polymark) | 93% | +14.7 pp | 8,287 |
+| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 89% | +7.3 pp | 2,688 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Is Martin Shkreli’s claim of P=BQP from OpenAI legitimate?](https://manifold.markets/Sketchy/is-martin-shkrelis-claim-of-pbqp-br) | 5% | -45.1 pp | 22,798 |
-| [Will the next White House Press Secretary after Katie Zachariah be a blonde woman?](https://manifold.markets/Tetraspace/will-the-next-white-house-press-sec) | 3% | -31.0 pp | 7,681 |
-| [Bitcoin above $55k before the end of 2026?](https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of) | 22% | -27.9 pp | 36,819 |
-| [Will a THIRD Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/qhyzn/will-a-third-millennium-prize-probl) | 25% | -24.0 pp | 9,258 |
-| [Will Bitcoin trade above $400k before it falls below $40k?](https://manifold.markets/mjmandl/will-bitcoin-trade-above-400k-befor) | 6% | -21.2 pp | 8,413 |
+| [Is Martin Shkreli’s claim of P=BQP from OpenAI legitimate?](https://manifold.markets/Sketchy/is-martin-shkrelis-claim-of-pbqp-br) | 5% | -44.7 pp | 7,749 |
+| [Will the next White House Press Secretary after Katie Zachariah be a blonde woman?](https://manifold.markets/Tetraspace/will-the-next-white-house-press-sec) | 2% | -32.2 pp | 1,926 |
+| [Will a THIRD Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/qhyzn/will-a-third-millennium-prize-probl) | 26% | -27.1 pp | 6,495 |
+| [2026 Time Person of the Year is related to Artificial Intelligence?](https://manifold.markets/Jack1/2026-time-person-of-the-year-is-rel) | 24% | -26.1 pp | 2,869 |
+| [Will McLaren Mastercard Formula 1 Team get 3rd in the World Constructors' Championship in the 2026 season?](https://manifold.markets/KingAK/will-mclaren-mastercard-formula-1-t) | 9% | -22.5 pp | 2,141 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
