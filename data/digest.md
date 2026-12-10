@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-10 03:01 UTC._
+_Snapshot generated 2026-12-10 22:44 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-10 03:01 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will Lego announce the release of another Vincent van Gogh set by Jan 1, 2027?](https://manifold.markets/Kat/will-lego-announce-the-release-of-a) | 98% | +84.7 pp | 3,517 |
-| [Will I get a formal job offer on or before Dec 15?](https://manifold.markets/Quroe/will-i-get-a-formal-job-offer-on-or) | 72% | +22.4 pp | 9,072 |
-| [Jensen out AGAIN by end of 2027?](https://manifold.markets/2b3o4o/jensen-out-again-by-end-of-2027) | 40% | +20.5 pp | 3,916 |
-| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 95% | +20.0 pp | 7,108 |
-| [Will TIME's 2026 Person of the Year be EXCLUSIVELY one person?](https://manifold.markets/Marnix/will-times-2026-person-of-the-year-CRgps2qQQ2) | 50% | +11.2 pp | 5,881 |
+| [Will Palestinian-led parties vote to establish or join Israel's next government?](https://manifold.markets/TonyBaloney/will-a-palestinianled-party-join-is) | 99% | +40.5 pp | 8,059 |
+| [Will the German AfD be in power on state (Bundesland) level by the end of 2026?](https://manifold.markets/rayman2000/will-the-german-afd-be-in-power-on) | 98% | +32.8 pp | 1,413 |
+| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 99% | +20.4 pp | 28,619 |
+| [Will I get a formal job offer on or before Dec 15?](https://manifold.markets/Quroe/will-i-get-a-formal-job-offer-on-or) | 60% | +10.0 pp | 5,734 |
+| [AI bubble pops in 2026?](https://manifold.markets/Louis_Z/ai-bubble-pops-in-2026) | 24% | +8.2 pp | 2,643 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Bitcoin price between $42k and $47k at EOY 2026?](https://manifold.markets/Jack1/bitcoin-price-between-42-and-47k-at) | 18% | -31.7 pp | 815 |
-| [Will Benjamin Netanyahu still be Prime Minister at the end of 2026?](https://manifold.markets/afekelbaz/will-benjamin-netanyahu-still-be-pr) | 4% | -21.8 pp | 2,625 |
-| [[ACX 2026] Will the S&P 500 close above 7,500 at the end of 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov) | 30% | -17.9 pp | 3,203 |
-| [Will I be >90% convinced that it's possible to simulate a human on a laptop?](https://manifold.markets/jellywastaken/will-i-be-90-convinced-that-its-pos) | 32% | -17.7 pp | 5,342 |
-| [Will the S&P 500 increase in at least 3 of the 4 quarters of 2026?](https://manifold.markets/Ernie/will-the-sp-500-increase-in-at-leas) | 15% | -16.1 pp | 1,336 |
+| [Bitcoin above $55k before the end of 2026?](https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of) | 30% | -51.5 pp | 4,182 |
+| [Will the 2026 TIME Person of the Year be abstract?](https://manifold.markets/nikki/will-the-2026-time-person-of-the-ye-Np2zAnz9hl) | 1% | -49.0 pp | 11,303 |
+| [Will Benjamin Netanyahu still be Prime Minister at the end of 2026?](https://manifold.markets/afekelbaz/will-benjamin-netanyahu-still-be-pr) | 1% | -26.8 pp | 8,308 |
+| [[ACX 2026] Will the S&P 500 close above 7,500 at the end of 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov) | 19% | -26.4 pp | 4,727 |
+| [Unemployment rate for new college grads increases in 2026?](https://manifold.markets/brod/unemployment-rate-for-new-college-g) | 4% | -25.5 pp | 6,810 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
