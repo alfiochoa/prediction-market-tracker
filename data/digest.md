@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-10 22:44 UTC._
+_Snapshot generated 2026-12-11 15:06 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-10 22:44 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will Palestinian-led parties vote to establish or join Israel's next government?](https://manifold.markets/TonyBaloney/will-a-palestinianled-party-join-is) | 99% | +40.5 pp | 8,059 |
-| [Will the German AfD be in power on state (Bundesland) level by the end of 2026?](https://manifold.markets/rayman2000/will-the-german-afd-be-in-power-on) | 98% | +32.8 pp | 1,413 |
-| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 99% | +20.4 pp | 28,619 |
-| [Will I get a formal job offer on or before Dec 15?](https://manifold.markets/Quroe/will-i-get-a-formal-job-offer-on-or) | 60% | +10.0 pp | 5,734 |
-| [AI bubble pops in 2026?](https://manifold.markets/Louis_Z/ai-bubble-pops-in-2026) | 24% | +8.2 pp | 2,643 |
+| [Will we see analog accelerators in consumer hardware by the end of 2026?](https://manifold.markets/AidenPetersen/will-we-see-analog-accelerators-in) | 96% | +84.2 pp | 3,127 |
+| [Will SpaceX launch Starship Flight 16 before 2027?](https://manifold.markets/Terminator2/will-spacex-launch-starship-flight-h0s0952Qlp) | 90% | +41.7 pp | 1,683 |
+| [Will a wild animal be infected with the New World screwworm in the US, before 2027?](https://manifold.markets/Liedholm/will-a-wild-animal-be-infected-with) | 95% | +26.9 pp | 6,654 |
+| [[ACX 2026] Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-benjamin-netanyahu-ce) | 99% | +15.9 pp | 27,145 |
+| [Will Donald Trump resign as US President during his second term?](https://manifold.markets/cash/will-donald-trump-resign-as-us-pres) | 19% | +12.0 pp | 10,871 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Bitcoin above $55k before the end of 2026?](https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of) | 30% | -51.5 pp | 4,182 |
-| [Will the 2026 TIME Person of the Year be abstract?](https://manifold.markets/nikki/will-the-2026-time-person-of-the-ye-Np2zAnz9hl) | 1% | -49.0 pp | 11,303 |
-| [Will Benjamin Netanyahu still be Prime Minister at the end of 2026?](https://manifold.markets/afekelbaz/will-benjamin-netanyahu-still-be-pr) | 1% | -26.8 pp | 8,308 |
-| [[ACX 2026] Will the S&P 500 close above 7,500 at the end of 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov) | 19% | -26.4 pp | 4,727 |
-| [Unemployment rate for new college grads increases in 2026?](https://manifold.markets/brod/unemployment-rate-for-new-college-g) | 4% | -25.5 pp | 6,810 |
+| [Bitcoin above $55k before the end of 2026?](https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of) | 30% | -37.5 pp | 3,276 |
+| [[ACX 2026] Will the S&P 500 close above 7,500 at the end of 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov) | 19% | -21.9 pp | 2,861 |
+| [Will Bibi still be the prime minister of Israel in 2027?](https://manifold.markets/97ec/will-bibi-still-be-the-prime-minist) | 1% | -19.6 pp | 10,366 |
+| [Will Benjamin Netanyahu still be Prime Minister at the end of 2026?](https://manifold.markets/afekelbaz/will-benjamin-netanyahu-still-be-pr) | 1% | -18.5 pp | 10,796 |
+| [Will Zvi pull a Full Inkhaven in December 2026?](https://manifold.markets/ZviMowshowitz/will-zvi-pull-a-full-inkhaven-in-de) | 34% | -15.7 pp | 1,640 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
