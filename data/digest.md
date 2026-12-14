@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-13 21:36 UTC._
+_Snapshot generated 2026-12-14 14:04 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-13 21:36 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will we see analog accelerators in consumer hardware by the end of 2026?](https://manifold.markets/AidenPetersen/will-we-see-analog-accelerators-in) | 93% | +81.1 pp | 2,782 |
-| [Klingbeil steps down as SPD leader before the end of 2026](https://manifold.markets/AmadeoBordiga/klingbeil-steps-down-as-spd-leader) | 92% | +80.4 pp | 2,022 |
-| [Will I get accepted into RSI 2027?](https://manifold.markets/EricGuo/will-i-get-accepted-into-rsi-2027) | 79% | +23.4 pp | 936 |
-| [Will Trump resign prior to the end of his term?](https://manifold.markets/TotalVerb/will-trump-resign-prior-to-the-end) | 18% | +15.2 pp | 4,858 |
-| [Will Zvi pull a Full Inkhaven in December 2026?](https://manifold.markets/ZviMowshowitz/will-zvi-pull-a-full-inkhaven-in-de) | 63% | +13.0 pp | 1,099 |
+| [Will Trump resign prior to the end of his term?](https://manifold.markets/TotalVerb/will-trump-resign-prior-to-the-end) | 14% | +11.1 pp | 1,741 |
+| [OpenAI Claims to Solve another Millennium Prize Problem before 2027?](https://manifold.markets/JaundicedBaboon/openai-claims-to-solve-another-mill) | 25% | +11.0 pp | 2,056 |
+| [Will Vio And Celeste stay married before 2036?](https://manifold.markets/vmfunc/will-vio-and-celeste-stay-married-b) | 15% | +9.7 pp | 666 |
+| [Will Donald Trump resign as US President during his second term?](https://manifold.markets/cash/will-donald-trump-resign-as-us-pres) | 13% | +6.9 pp | 68,205 |
+| [Will a room-temperature, atmospheric pressure superconductor be discovered before 2030?](https://manifold.markets/AaronLehmann/will-a-roomtemperature-atmospheric) | 21% | +6.1 pp | 2,593 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will the Clay Mathematics Institute announce a Millennium Prize Problem solved before 2028?](https://manifold.markets/Grothenfla/will-some-millennium-prize-problem-05gI2qugU2) | 46% | -53.0 pp | 11,609 |
-| [Will AI de facto control the US federal government by EOY 2028?](https://manifold.markets/JoshSnider/will-ai-de-facto-control-the-us-fed) | 7% | -42.8 pp | 2,638 |
-| [Will Anthropic release a new Opus model by 12/20/26?](https://manifold.markets/mozai/will-anthropic-release-a-new-opus-m) | 25% | -24.8 pp | 596 |
-| [Will an AI solve a Millennium problem by EOY 2027?](https://manifold.markets/DanielMittelman/will-an-ai-solve-a-millennium-probl) | 65% | -20.4 pp | 14,861 |
-| [Will Benjamin Netanyahu still be Prime Minister at the end of 2026?](https://manifold.markets/afekelbaz/will-benjamin-netanyahu-still-be-pr) | 2% | -10.0 pp | 11,965 |
+| [Will Puka Nacua have more career regular season receiving yards than Jaxon Smith-Njigba through the 2026 regular season?](https://manifold.markets/pitstop/will-puka-nacua-have-more-career-re) | 16% | -71.8 pp | 1,703 |
+| [Will Zanbrik be in the first page of Google results for "image to lego"?](https://manifold.markets/A/will-zanbrik-be-in-the-first-page-o) | 15% | -35.0 pp | 1,407 |
+| [[ACX 2026] Will the S&P 500 close above 7,500 at the end of 2026?](https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov) | 9% | -28.9 pp | 5,997 |
+| [Will Anthropic release a new Opus model by 12/20/26?](https://manifold.markets/mozai/will-anthropic-release-a-new-opus-m) | 30% | -20.0 pp | 1,910 |
+| [Will a THIRD Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/qhyzn/will-a-third-millennium-prize-probl) | 21% | -18.9 pp | 3,054 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
