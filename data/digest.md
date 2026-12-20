@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-20 17:23 UTC._
+_Snapshot generated 2026-12-20 21:37 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-20 17:23 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will a Millennium Prize Problem be solved in December 2026?](https://manifold.markets/00Cg9/will-a-millennium-prize-problem-be-Ltzs6A2zSg) | 99% | +79.2 pp | 4,334 |
-| [Will a THIRD Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/qhyzn/will-a-third-millennium-prize-probl) | 99% | +78.2 pp | 115,746 |
-| [Will ANOTHER millennium prize problem be solved in 2026?](https://manifold.markets/BionicD0LPH1N/will-another-millennium-prize-probl-cOUNcNulSp) | 99% | +75.6 pp | 15,674 |
-| [Will Trump go a full week without speaking live on camera before the end of 2026?](https://manifold.markets/bens/will-trump-go-a-full-week-without-s) | 91% | +72.5 pp | 4,887 |
-| [Will there be a new(ly) major war in 2026?](https://manifold.markets/EvanDaniel/will-there-be-a-newly-major-war-in) | 63% | +36.1 pp | 1,754 |
+| [OpenAI Claims to Solve another Millennium Prize Problem before 2027?](https://manifold.markets/JaundicedBaboon/openai-claims-to-solve-another-mill) | 100% | +74.3 pp | 3,275 |
+| [Will Trump go a full week without speaking live on camera before the end of 2026?](https://manifold.markets/bens/will-trump-go-a-full-week-without-s) | 90% | +71.2 pp | 2,294 |
+| [Will there be a new(ly) major war in 2026?](https://manifold.markets/EvanDaniel/will-there-be-a-newly-major-war-in) | 62% | +35.2 pp | 1,714 |
+| [Will Maduro be the Leader of Venezuela at the end of 2026? [Polymarket]](https://manifold.markets/MonicaLewinsky/venezuela-leader-end-of-2026-polyma) | 82% | +32.0 pp | 3,226 |
+| [Will all 7 Millenium Problems be solved by the end of 2027](https://manifold.markets/JoshuaTindall/will-all-7-milleniun-problems-be-so) | 51% | +24.8 pp | 3,426 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| ["Dune: Part Three" opening weekend >$100 million?](https://manifold.markets/Ziddletwix/dune-part-three-opening-weekend-100) | 2% | -42.6 pp | 9,386 |
-| [Will gold drop below 3400 on xauusd before monday market close](https://manifold.markets/RobVingerhoet/will-gold-drop-below-3400-on-xauusd) | 11% | -38.8 pp | 4,439 |
-| [Will a FOURTH Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/ms/will-a-fourth-millennium-prize-prob) | 19% | -31.0 pp | 22,161 |
-| [Will RAY post reviews of at least five Scott Alexander essays before EOY?](https://manifold.markets/jacksonpolack/will-ray-post-reviews-of-at-least-f) | 18% | -11.8 pp | 6,000 |
-| [Will AI wipe out humanity by 2030? [resolves N/A in 2027]](https://manifold.markets/EliezerYudkowsky/will-ai-wipe-out-humanity-by-2030-r) | 20% | -10.9 pp | 9,041 |
+| [Will gold drop below 3400 on xauusd before monday market close](https://manifold.markets/RobVingerhoet/will-gold-drop-below-3400-on-xauusd) | 4% | -46.1 pp | 5,500 |
+| ["Dune: Part Three" opening weekend >$100 million?](https://manifold.markets/Ziddletwix/dune-part-three-opening-weekend-100) | 1% | -38.6 pp | 10,121 |
+| [Will Anthropic release a new Claude Opus or Fable model before December 21, 2026?](https://manifold.markets/winged_one/will-anthropic-release-a-new-claude-9t89yCc6qc) | 2% | -33.1 pp | 3,993 |
+| [Will a FOURTH Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/ms/will-a-fourth-millennium-prize-prob) | 20% | -30.0 pp | 38,433 |
+| [Will the Chess musical announce a US tour by the end of 2026?](https://manifold.markets/NathanScott/will-the-chess-musical-announce-a-u) | 4% | -25.7 pp | 1,266 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
