@@ -1,6 +1,6 @@
 # What moved this week
 
-_Snapshot generated 2026-12-27 05:45 UTC._
+_Snapshot generated 2026-12-27 13:17 UTC._
 
 > Play-money prediction data from Manifold Markets (MANA, not real money). Reference/demo data only: not forecasts, not investment advice.
 
@@ -8,21 +8,21 @@ _Snapshot generated 2026-12-27 05:45 UTC._
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Anthropic flips Apple before 2030?](https://manifold.markets/Bayesian/anthropic-laps-apple-in-2030) | 48% | +8.0 pp | 18,723 |
-| [In early 2028, will an AI be able to generate a full high-quality movie to a prompt?](https://manifold.markets/ScottAlexander/in-2028-will-an-ai-be-able-to-gener) | 62% | +7.7 pp | 13,055 |
-| [Will the United States conduct a military strike against Cuba in 2026?](https://manifold.markets/Echale1Palo2Mas3Palo/will-the-united-states-conduct-a-mi) | 16% | +5.2 pp | 22,614 |
-| [Will Donald Trump resign as US President during his second term?](https://manifold.markets/cash/will-donald-trump-resign-as-us-pres) | 14% | +2.2 pp | 2,680 |
+| [Will bitcoin be above $50,000 before the end of 2026?](https://manifold.markets/finnishgambler/will-bitcoin-be-above-50000-before) | 99% | +49.0 pp | 1,137 |
+| [Will AI produce Nobel-caliber science in 2027?](https://manifold.markets/dreev/will-ai-produce-nobelcaliber-scienc) | 66% | +15.6 pp | 1,064 |
+| [Anthropic flips Apple before 2030?](https://manifold.markets/Bayesian/anthropic-laps-apple-in-2030) | 48% | +7.7 pp | 10,503 |
 | [Will Claudia Sheinbaum remain president of Mexico through EoY 2026?](https://manifold.markets/Marnix/will-claudia-sheinbaum-remain-presi) | 99% | +2.0 pp | 4,000 |
+| [SpaceX owns launch/landing facility in Australia before 2028](https://manifold.markets/Inosen_Infinity/spacex-owns-launchlanding-facility) | 21% | +1.5 pp | 61,899 |
 
 ## Biggest fallers (7 days)
 
 | Market | Now | 7d change | 24h volume (MANA) |
 |---|---|---|---|
-| [Will sleep be needed to live and function by 2040?](https://manifold.markets/corrus/will-sleep-be-needed-to-live-and-fu) | 61% | -23.2 pp | 10,579 |
-| [Will Chat GPT 7 release before the end of 2027?](https://manifold.markets/strutheo/will-chat-gpt-7-release-before-the) | 60% | -15.8 pp | 28,725 |
-| [Will a FOURTH Millennium Prize problem be solved by the end of 2026?](https://manifold.markets/ms/will-a-fourth-millennium-prize-prob) | 8% | -13.5 pp | 7,068 |
-| [At least 5 Millennium Prize problems solved by the end of 2026?](https://manifold.markets/Plant/5-millennium-prize-problems-solved) | 8% | -13.4 pp | 21,278 |
-| [Will BART close multiple stations in 2027?](https://manifold.markets/Conflux/will-bart-close-multiple-stations-i) | 9% | -9.7 pp | 1,079 |
+| [All Millennium Prize Problems solved before February 2027?](https://manifold.markets/00Cg9/all-millennium-prize-problems-solve-NSqpNzOcOO) | 10% | -39.8 pp | 5,976 |
+| [Will we conclude Tesla launched level 4 robotaxis in summer 2025?](https://manifold.markets/dreev/will-tesla-count-as-a-waymo-competi) | 12% | -29.9 pp | 5,104 |
+| [Will sleep be needed to live and function by 2040?](https://manifold.markets/corrus/will-sleep-be-needed-to-live-and-fu) | 59% | -24.8 pp | 4,152 |
+| [Will Trump meet Kim Jong Un in person during his second term?](https://manifold.markets/Brierbr/if-trump-wins-the-2024-election-wil-PAcAUAARIZ) | 38% | -15.4 pp | 5,596 |
+| [Will Chat GPT 7 release before the end of 2027?](https://manifold.markets/strutheo/will-chat-gpt-7-release-before-the) | 60% | -15.2 pp | 23,540 |
 
 ---
 Data: Manifold Markets (https://manifold.markets), public API.
